@@ -1,41 +1,35 @@
-# Website
+# Hoppscotch User Guide
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+A beginner-friendly user guide for testing APIs with [Hoppscotch](https://hoppscotch.io), built with [Docusaurus](https://docusaurus.io/). It is a technical writing sample.
 
-## Installation
+Live site: https://madhumita96.github.io/hoppscotch-docs/
+
+## What the guide covers
+
+- **Introduction:** who the guide is for and what you will learn
+- **Setup:** opening Hoppscotch, signing in, mobile access and a comparison with Postman setup
+- **Getting started:** sending your first request
+- **Advanced usage:** POST requests, custom headers, collections, environments and keyboard shortcuts
+
+## Run it locally
 
 ```bash
-yarn
+npm install
+npm start
 ```
-
-## Local Development
-
-```bash
-yarn start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
 
 ## Build
 
 ```bash
-yarn build
+npm run build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+The static site is generated in the `build` folder.
 
-## Deployment
+## Deploy
 
-Using SSH:
+The site is published from the `gh-pages` branch.
 
 ```bash
-USE_SSH=true yarn deploy
+GIT_USER=<your GitHub username> npm run deploy
 ```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
